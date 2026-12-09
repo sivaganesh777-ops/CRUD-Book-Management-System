@@ -28,6 +28,29 @@ Create a `Book` model with the following fields:
 7. Configure URL routing and create the required HTML templates.
 8. Test all CRUD operations in the browser.
 
+### source code 
+
+```
+from django.db import models
+
+
+class Book(models.Model):
+    title = models.CharField(max_length=200)
+    author = models.CharField(max_length=200)
+    price = models.IntegerField()
+
+    def __str__(self):
+        return self.title
+```
+
+### output
+
+<img width="1610" height="712" alt="Screenshot 2026-12-09 193148" src="https://github.com/user-attachments/assets/801d97ba-6e41-4976-bb22-8d0770217424" />
+<img width="1610" height="732" alt="Screenshot 2026-12-09 193211" src="https://github.com/user-attachments/assets/c9c1129d-7e80-415c-a769-cd6387f42bb6" />
+<img width="1610" height="732" alt="Screenshot 2026-12-09 193233" src="https://github.com/user-attachments/assets/8356f425-e1a1-4446-8695-541ffb9c73c2" />
+<img width="1582" height="701" alt="Screenshot 2026-12-09 193306" src="https://github.com/user-attachments/assets/f8a13d86-e76a-4ee4-b2d4-c2ad08f71a61" />
+
+
 **Expected Result:**
 
 A working Django MVT application that performs Create, Read, Update, and Delete operations on book records using Django ORM.
