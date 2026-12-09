@@ -1,6 +1,6 @@
 # CRUD-Book-Management-System
 # Exercise: Django MVT – CRUD Operations
-
+# Date: 15.10.2026
 **Title:** Book Management System
 
 **Aim:** To develop a simple Book Management System using Django MVT architecture and perform CRUD operations using Django ORM.
