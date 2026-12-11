@@ -42,7 +42,49 @@ class Book(models.Model):
     def __str__(self):
         return self.title
 ```
+```
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Management System</title>
+</head>
+<body>
+
+    <h1>Book Management System</h1>
+
+    <a href="{% url 'add_book' %}">Add New Book</a>
+
+    <h2>Book Details</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Price</th>
+            <th>Action</th>
+        </tr>
+
+        {% for book in books %}
+        <tr>
+            <td>{{ book.id }}</td>
+            <td>{{ book.title }}</td>
+            <td>{{ book.author }}</td>
+            <td>{{ book.price }}</td>
+            <td>
+                <a href="{% url 'update_book' book.id %}">Edit</a>
+                |
+                <a href="{% url 'delete_book' book.id %}">Delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+</body>
+</html>
+```
 ### output
 
 <img width="1610" height="712" alt="Screenshot 2026-12-09 193148" src="https://github.com/user-attachments/assets/801d97ba-6e41-4976-bb22-8d0770217424" />
